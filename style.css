@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding:0;
+}
+body{
+    background-color: rgb(245, 238, 255);
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 219, 225);
+    padding:20px;
+}
+nav ul{
+    display:flex;
+    list-style: none;
+    gap: 40px;
+}
+nav h1{
+    font-size: 60px;
+    color:rgb(245, 104, 128);
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 30px;
+    color:rgb(0, 0, 0);
+    transition: 0.7s;
+}
+nav ul li a:hover{
+    color:rgb(245, 104, 128);
+}
+#home{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color: white;
+}
+#home b{
+    font-size: 30px;
+}
+#home h2{
+    color:rgb(245, 104, 128);
+    font-size: 50px;
+}
+#home span{
+    font-size: 30px;
+}
+.gioithieu{
+    text-align: center;
+}
+.gioithieu h2{
+    font-size: 50px;
+    padding: 20px;
+    color: rgb(245, 104, 128);
+}
+.gioithieu span{
+    font-size: 20px;
+}
+.nvmeo{
+    text-align: center;
+    padding: 30px;
+    font-size: 30px;
+    color: rgb(245, 104, 128);
+}
+.themeo{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    flex-wrap: wrap;
+    padding: 20px;
+    font-size: 20px;
+}
+.cardmeo{
+    text-align: center;
+    border:1px solid rgb(117, 117, 117);
+    border-radius: 15px;
+    margin: 20px 40px;
+    padding: 20px;
+    width: 200px;
+}
+.cardmeo img{
+    border-radius: 10px;
+    transition: 1s;
+}
+.cardmeo img:hover{
+    transform:scale(0.90);
+}
+.noidung{
+    text-align: center;
+    padding: 20px;
+}
+.noidung h1{
+    font-size: 40px;
+    color: rgb(245, 104, 128);
+}
+.noidung span{
+    font-size: 20px;
+}
+.tangtret,.tang1,.tang2{
+    display:flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 25px;
+    border: 2px solid rgb(255, 212, 133);
+    border-radius: 10px;
+    margin: 20px 40px;
+    padding: 20px;
+    border-left: 10px solid rgb(162, 162, 255);
+    background-color: rgb(255, 219, 207);
+}
+.tangtret img,.tang1 img,.tang2 img{
+    margin-left:auto;
+    border-radius: 10px;
+    transition: 1s;
+}
+.tangtret img:hover,.tang1 img:hover,.tang2 img:hover{
+    transform: scale(1.1);
+}
+.tangtret h2{
+    color:rgb(245, 104, 128);
+}
+.tang1 h2{
+    color:rgb(245, 104, 128);
+}
+.tang2 h2{
+    color:rgb(245, 104, 128);
+}
+footer {
+    background-color:rgb(255, 219, 225);
+    padding: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+footer p{
+    color: rgb(255, 166, 2);
+}
+#menu{
+    display: none;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+#menu h2{
+    color:rgb(245, 104, 128);
+}
+.menucard{
+    border: 2px solid rgb(255, 212, 133);
+    border-radius: 10px;
+    border-left: 10px solid rgb(162, 162, 255);
+    padding: 20px;
+    margin: 10px;
+    background-color: rgb(255, 219, 207);
+}
+#lienhe{
+    display: none;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+#lienhe h2{
+    color: rgb(245, 104, 128);
+}
+#admin{
+    display: none;
+    text-align: center;
+    font-size:30px;
+    padding:20px;
+}
+.tong h2{
+    color:rgb(245, 104, 128);
+    padding: 20px;
+}
+.the{
+    display: flex;
+    justify-content: space-around;
+}
+.the .card{
+    border:1px solid rgb(255, 212, 133);
+    border-radius: 10px;
+    border-left: 5px solid rgb(162, 162, 255);
+    background-color: rgb(255, 219, 207);
+    padding: 15px;
+}
+.welcome{
+    padding: 30px;
+}
+.monlist .item{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid rgb(255, 212, 133);
+    border-radius: 10px;
+    border-left: 10px solid rgb(162, 162, 255);
+    background-color: rgb(255, 219, 207);
+    padding: 20px;
+    margin:5px;
+}
+#donhang {
+    width: 80%;
+    margin:0 auto;
+}
+#donhang h2 {
+    text-align: center;
+}
+.donhangtable {
+    width: 100%;
+    padding: 20px;
+    border: 1px solid rgb(255, 212, 133);
+    border-radius: 10px;
+    border-left: 10px solid rgb(162, 162, 255);
+    background-color: rgb(255, 219, 207);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
